@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://claudineipareschi.github.io/sitemap.xml
